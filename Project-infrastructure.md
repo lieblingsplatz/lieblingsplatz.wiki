@@ -6,12 +6,13 @@
 * http://codefor.de/projekte/2015-04-27-lieblingsplatz.html
 
 ## App Features
-* KITA map
-* KITA list
+ 1. Display KITAs on a map and filter by some categories
+ 2. KITA list: Compile list of interesting KITAs into a personal list
 
 ## Basic stack
 * python3
 * Django 1.8
+* leaflet.js
 
 ## Repository
 * GitHub, https://github.com/lieblingsplatz/lieblingsplatz
