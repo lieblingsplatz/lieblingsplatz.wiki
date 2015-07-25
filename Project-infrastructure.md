@@ -1,0 +1,44 @@
+# Project infrastructure
+
+## Website
+http://codefor.de/projekte/2015-04-27-lieblingsplatz.html
+
+## App Features
+KITA map
+KITA list
+
+## Basic stack
+python3
+Django 1.8
+
+## Repository
+GitHub, https://github.com/lieblingsplatz/lieblingsplatz
+Public Code
+
+## Communication
+Email and GitHub: Wiki (for documentation) and Issues (for tickets)
+
+## Programming approach
+TDD
+Pair Programming (Screen sharing via GoogleHangouts). Remember to switch roles often!
+
+## Development environment setup
+Postgres
+Virtualenv/conda env
+Pip
+Heroku
+Selenium
+Django 1.8
+Python3
+
+## Models/data (TBD)
+From features, but should be discussed at length. 
+
+## Django (TBD)
+CBV vs. FBV
+
+# Deployment platform (TBD)
+Heroku
+Python Anywhere
+Digital Ocean
+Code for Germany hosting?
