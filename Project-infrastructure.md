@@ -31,7 +31,7 @@
 * Python3
 
 Scaper
- * currently written in Python 2.7 using Mechanize, to be ported to [MechanicalSoup](https://github.com/hickford/MechanicalSoup)
+ * currently written in Python 2.7 using Mechanize, to be ported to [MechanicalSoup](https://github.com/hickford/MechanicalSoup) and Python 3
 
 ## Models/data (TBD)
 * From features, but should be discussed at length. 
