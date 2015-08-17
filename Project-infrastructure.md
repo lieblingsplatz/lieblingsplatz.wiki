@@ -8,7 +8,7 @@
 ## Basic stack
 * Python 3
 * Django 1.8
-* leaflet.js
+* leaflet.js & OpenStreetMap
 
 ## Repository
 * GitHub, https://github.com/lieblingsplatz/lieblingsplatz
