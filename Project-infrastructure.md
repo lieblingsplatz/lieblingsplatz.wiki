@@ -30,6 +30,9 @@
 * Django 1.8
 * Python3
 
+Scaper
+ * currently written in Python 2.7 using Mechanize, to be ported to [MechanicalSoup](https://github.com/hickford/MechanicalSoup)
+
 ## Models/data (TBD)
 * From features, but should be discussed at length. 
 
